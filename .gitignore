@@ -1,0 +1,15 @@
+ssh_keys/id_mcit5830
+
+
+
+__pycache__/
+
+*.pyc
+
+
+
+.codio
+
+.settings
+
+.guides/
